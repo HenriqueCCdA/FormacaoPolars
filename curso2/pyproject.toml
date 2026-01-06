@@ -1,0 +1,11 @@
+[project]
+name = "curso2"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.5.1",
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "polars>=1.36.1",
+    "pyarrow>=22.0.0",
+]

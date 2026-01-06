@@ -1,0 +1,12 @@
+[project]
+name = "curso1"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "altair>=6.0.0",
+    "jupyterlab>=4.5.1",
+    "polars>=1.36.1",
+    "vegafusion[embed]>=2.0.3",
+    "vl-convert-python>=1.8.0",
+    "wordcloud>=1.9.5",
+]
